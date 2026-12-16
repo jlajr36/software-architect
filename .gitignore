@@ -1,3 +1,31 @@
-*.local
-*.private
+# secret
 *.secret
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+
+# Code::Blocks files
+*.layout
+*.depend
+
+# Build directories
+bin/
+obj/
+build/
+
+# Debug files
+*.pdb
+*.ilk
+*.pch
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# manuals
+manuals/
